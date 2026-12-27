@@ -1,0 +1,136 @@
+<?xml version="1.0" ?>
+<?xml-stylesheet type="text/xsl" href="system_metrics.xsl"?>
+<SystemDiagnosticsReport version="3.0" generated="2026-12-24T20:49:30-08:00" sourceFormat="Semicolon-Delimited Text">
+  <DocumentMetadata>
+    <Title>Complete System Memory &amp; Disk Extraction</Title>
+    <SourceDelimiter>;</SourceDelimiter>
+    <TotalRecords>4</TotalRecords>
+    <SubsystemsAnalyzed>Memory, Disk</SubsystemsAnalyzed>
+  </DocumentMetadata>
+  <OriginalSourceText>Entry;Info
+Memory Capacity;500 KB
+Memory usage;41.4873 KB
+Disk Capacity;9.53674 MB
+Disk usage;1.55019 MB</OriginalSourceText>
+  <RawExtractedTable>
+    <Headers>
+      <Header col="1">RowID</Header>
+      <Header col="2">Entry</Header>
+      <Header col="3">Info</Header>
+    </Headers>
+    <Rows>
+      <Row id="1">
+        <RowID>1</RowID>
+        <Entry>Memory Capacity</Entry>
+        <Info>500 KB</Info>
+      </Row>
+      <Row id="2">
+        <RowID>2</RowID>
+        <Entry>Memory usage</Entry>
+        <Info>41.4873 KB</Info>
+      </Row>
+      <Row id="3">
+        <RowID>3</RowID>
+        <Entry>Disk Capacity</Entry>
+        <Info>9.53674 MB</Info>
+      </Row>
+      <Row id="4">
+        <RowID>4</RowID>
+        <Entry>Disk usage</Entry>
+        <Info>1.55019 MB</Info>
+      </Row>
+    </Rows>
+  </RawExtractedTable>
+  <ParsedFieldsTable>
+    <Rows>
+      <Row id="1">
+        <OriginalEntry>Memory Capacity</OriginalEntry>
+        <Category>Memory</Category>
+        <MetricType>Capacity</MetricType>
+        <NumericValue>500.0</NumericValue>
+        <Unit>KB</Unit>
+      </Row>
+      <Row id="2">
+        <OriginalEntry>Memory usage</OriginalEntry>
+        <Category>Memory</Category>
+        <MetricType>Usage</MetricType>
+        <NumericValue>41.4873</NumericValue>
+        <Unit>KB</Unit>
+      </Row>
+      <Row id="3">
+        <OriginalEntry>Disk Capacity</OriginalEntry>
+        <Category>Disk</Category>
+        <MetricType>Capacity</MetricType>
+        <NumericValue>9.53674</NumericValue>
+        <Unit>MB</Unit>
+      </Row>
+      <Row id="4">
+        <OriginalEntry>Disk usage</OriginalEntry>
+        <Category>Disk</Category>
+        <MetricType>Usage</MetricType>
+        <NumericValue>1.55019</NumericValue>
+        <Unit>MB</Unit>
+      </Row>
+    </Rows>
+  </ParsedFieldsTable>
+  <ResourceSummaryTable>
+    <Resource name="Memory" unit="KB">
+      <Used>41.4873</Used>
+      <Capacity>500.0</Capacity>
+      <Available>458.5127</Available>
+      <UtilizationPercent>8.3</UtilizationPercent>
+      <FreePercent>91.7</FreePercent>
+      <Status>Healthy / Low Load</Status>
+    </Resource>
+    <Resource name="Disk" unit="MB">
+      <Used>1.55019</Used>
+      <Capacity>9.53674</Capacity>
+      <Available>7.98655</Available>
+      <UtilizationPercent>16.25</UtilizationPercent>
+      <FreePercent>83.75</FreePercent>
+      <Status>Healthy / Low Load</Status>
+    </Resource>
+  </ResourceSummaryTable>
+  <UnitConversionsTable>
+    <ConversionRow metric="Memory Capacity">
+      <OriginalValue>500.0 KB</OriginalValue>
+      <Bytes_Binary>512000.0</Bytes_Binary>
+      <KB_Binary>500.0</KB_Binary>
+      <MB_Binary>0.488281</MB_Binary>
+      <GB_Binary>0.00047684</GB_Binary>
+      <Bytes_Decimal>500000.0</Bytes_Decimal>
+      <KB_Decimal>500.0</KB_Decimal>
+      <MB_Decimal>0.5</MB_Decimal>
+    </ConversionRow>
+    <ConversionRow metric="Memory usage">
+      <OriginalValue>41.4873 KB</OriginalValue>
+      <Bytes_Binary>42483.0</Bytes_Binary>
+      <KB_Binary>41.4873</KB_Binary>
+      <MB_Binary>0.040515</MB_Binary>
+      <GB_Binary>3.957e-05</GB_Binary>
+      <Bytes_Decimal>41487.3</Bytes_Decimal>
+      <KB_Decimal>41.4873</KB_Decimal>
+      <MB_Decimal>0.041487</MB_Decimal>
+    </ConversionRow>
+    <ConversionRow metric="Disk Capacity">
+      <OriginalValue>9.53674 MB</OriginalValue>
+      <Bytes_Binary>9999996.68</Bytes_Binary>
+      <KB_Binary>9765.62176</KB_Binary>
+      <MB_Binary>9.53674</MB_Binary>
+      <GB_Binary>0.00931322</GB_Binary>
+      <Bytes_Decimal>9536740.0</Bytes_Decimal>
+      <KB_Decimal>9536.74</KB_Decimal>
+      <MB_Decimal>9.53674</MB_Decimal>
+    </ConversionRow>
+    <ConversionRow metric="Disk usage">
+      <OriginalValue>1.55019 MB</OriginalValue>
+      <Bytes_Binary>1625492.03</Bytes_Binary>
+      <KB_Binary>1587.39456</KB_Binary>
+      <MB_Binary>1.55019</MB_Binary>
+      <GB_Binary>0.00151386</GB_Binary>
+      <Bytes_Decimal>1550190.0</Bytes_Decimal>
+      <KB_Decimal>1550.19</KB_Decimal>
+      <MB_Decimal>1.55019</MB_Decimal>
+    </ConversionRow>
+  </UnitConversionsTable>
+</SystemDiagnosticsReport>

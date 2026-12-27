@@ -1,0 +1,459 @@
+{
+  "activeVideoFormat" : {
+    "deviceTypeName" : "Wide",
+    "format" : {
+      "frameRate" : 60,
+      "height" : 1440,
+      "width" : 1920
+    },
+    "isRecommendedFor4K" : false,
+    "isRecommendedForHighResolution" : false,
+    "supportsHDR" : false
+  },
+  "captureMode" : "object",
+  "cloud" : {
+    "capacity" : 1500000,
+    "confirmedPointCount" : 0,
+    "didAutoCoarsen" : false,
+    "isCapacityLimited" : false,
+    "memoryBytes" : 0,
+    "pointCount" : 0,
+    "voxelSize" : 0.0050000000000000001
+  },
+  "epoch" : 1,
+  "generatedAt" : "2026-12-21T16:30:16Z",
+  "hardware" : {
+    "depthCamera" : {
+      "constituentDevices" : [
+        "Back Camera"
+      ],
+      "depthDataResolutions" : [
+        {
+          "frameRate" : 0,
+          "height" : 180,
+          "width" : 320
+        }
+      ],
+      "formats" : [
+        {
+          "frameRate" : 60,
+          "height" : 144,
+          "width" : 192
+        },
+        {
+          "frameRate" : 60,
+          "height" : 288,
+          "width" : 352
+        },
+        {
+          "frameRate" : 60,
+          "height" : 360,
+          "width" : 480
+        },
+        {
+          "frameRate" : 60,
+          "height" : 480,
+          "width" : 640
+        },
+        {
+          "frameRate" : 30,
+          "height" : 720,
+          "width" : 1280
+        },
+        {
+          "frameRate" : 60,
+          "height" : 720,
+          "width" : 1280
+        },
+        {
+          "frameRate" : 60,
+          "height" : 1080,
+          "width" : 1440
+        },
+        {
+          "frameRate" : 30,
+          "height" : 1080,
+          "width" : 1920
+        },
+        {
+          "frameRate" : 60,
+          "height" : 1080,
+          "width" : 1920
+        },
+        {
+          "frameRate" : 60,
+          "height" : 1440,
+          "width" : 1920
+        },
+        {
+          "frameRate" : 30,
+          "height" : 2160,
+          "width" : 3840
+        },
+        {
+          "frameRate" : 60,
+          "height" : 2160,
+          "width" : 3840
+        },
+        {
+          "frameRate" : 30,
+          "height" : 3024,
+          "width" : 4032
+        }
+      ],
+      "lens" : {
+        "fieldOfViewDegrees" : 69.527439999999999,
+        "maximumExposureSeconds" : 1,
+        "maximumISO" : 5184,
+        "maximumZoomFactor" : 189,
+        "minimumExposureSeconds" : 1.4e-05,
+        "minimumFocusDistanceMillimeters" : 200,
+        "minimumISO" : 54
+      },
+      "manufacturer" : "Apple Inc.",
+      "modelID" : "com.apple.avfoundation.avcapturedevice.built-in_video:9",
+      "name" : "Back LiDAR Depth Camera",
+      "position" : "Back",
+      "uniqueID" : "com.apple.avfoundation.avcapturedevice.built-in_video:9"
+    },
+    "hasLiDARDepthCamera" : true,
+    "isSupported" : true,
+    "supports4KVideo" : true,
+    "supportsAppClipCodeTracking" : true,
+    "supportsBodyTracking" : true,
+    "supportsDeviceMotion" : true,
+    "supportsFaceTracking" : true,
+    "supportsGeoTracking" : true,
+    "supportsHighResolutionFrameCapture" : true,
+    "supportsMeshClassification" : true,
+    "supportsMeshReconstruction" : true,
+    "supportsObjectCapture" : true,
+    "supportsPeopleOcclusion" : true,
+    "supportsPhotogrammetry" : true,
+    "supportsSceneDepth" : true,
+    "supportsSmoothedSceneDepth" : true,
+    "supportsUserFaceTracking" : true,
+    "supportsWorldTracking" : true,
+    "videoFormats" : [
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 720,
+          "width" : 1280
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 720,
+          "width" : 1280
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : false,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 720,
+          "width" : 1280
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 720,
+          "width" : 1280
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : true,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 25,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 24,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : true
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 25,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 24,
+          "height" : 2160,
+          "width" : 3840
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1440,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 60,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      },
+      {
+        "deviceTypeName" : "Wide",
+        "format" : {
+          "frameRate" : 30,
+          "height" : 1080,
+          "width" : 1920
+        },
+        "isRecommendedFor4K" : false,
+        "isRecommendedForHighResolution" : true,
+        "supportsHDR" : false
+      }
+    ]
+  },
+  "isRecording" : false,
+  "isThermallyThrottled" : false,
+  "mesh" : {
+    "anchorCount" : 0,
+    "classificationCounts" : [
+
+    ],
+    "faceCount" : 0,
+    "surfaceArea" : 0,
+    "vertexCount" : 0
+  },
+  "motion" : {
+    "acceptedFrames" : 7351,
+    "clockOffsetSec" : 0.042360292000012123,
+    "evaluatedFrames" : 7417,
+    "gatingEnabled" : true,
+    "gravityAlignmentErrorDeg" : 0.83680071823279323,
+    "gyroDisagreementDeg" : 0.0046417138300728781,
+    "imuAvailable" : true,
+    "rejectedByReason" : {
+      "settling" : 18,
+      "trackingLimited" : 48
+    },
+    "sampleRateHz" : 100.20761765785323,
+    "steadiness" : 0.92029321037999801,
+    "thresholds" : {
+      "gyroMismatchFloorRad" : 0.059999999999999998,
+      "gyroMismatchFraction" : 0.34999999999999998,
+      "hardAngularSpeedRadPerSec" : 2,
+      "hardBlurPixels" : 10,
+      "maximumLinearSpeedMetersPerSec" : 2.5,
+      "recoveryFrames" : 3,
+      "shakeAccelerationG" : 0.69999999999999996,
+      "softAngularSpeedRadPerSec" : 0.59999999999999998,
+      "softBlurPixels" : 2,
+      "trackingSettleTimeSec" : 0.29999999999999999
+    }
+  },
+  "planes" : {
+    "classificationCounts" : [
+      {
+        "classification" : 0,
+        "count" : 1
+      }
+    ],
+    "horizontalCount" : 1,
+    "totalArea" : 0.29249996,
+    "verticalCount" : 0
+  },
+  "settings" : {
+    "capturesMesh" : true,
+    "edgeThreshold" : 0.040000000000000001,
+    "maximumRange" : 4,
+    "minimumConfidence" : 1,
+    "minimumRange" : 0.14999999999999999,
+    "rejectsEdges" : true,
+    "supportSurfaceMargin" : 0.012,
+    "usesMotionGating" : true,
+    "voxelSize" : 0.0050000000000000001
+  },
+  "stats" : {
+    "averageProcessingMilliseconds" : 0.57456769358510118,
+    "cameraPathLength" : 0.082924929999999994,
+    "droppedBusyFrames" : 0,
+    "inputFrameRate" : 59.977895282010067,
+    "insertedSamples" : 0,
+    "integratedFrames" : 0,
+    "maxDepth" : 4.25,
+    "minDepth" : 0.37939453000000001,
+    "processedFrames" : 7417,
+    "recordingDuration" : 0,
+    "rejectedFrames" : {
+      "settling" : 18,
+      "trackingLimited" : 48
+    },
+    "trackingResetCount" : 0
+  }
+}

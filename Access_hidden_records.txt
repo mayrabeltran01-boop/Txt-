@@ -1,0 +1,263 @@
+MICROSOFT ACCESS — HIDDEN RECORD EXTRACT
+Read-only binary inspection. Page numbers are zero-based; page size 4096 bytes.
+Strings are literal readable sequences, not fully decoded database rows. Adjacent strings may be joined.
+No medical records, chats, external database links or readable passwords were identified in the prior review; this does not rule out deleted or encoded content.
+The two .thmx filenames are verified; their complete file payloads have not been recovered.
+The two navigation inventory pages contain matching names, with MSysNameMap additionally visible on page 84. This is not proof of intentional deletion.
+
+=== Database1.accdb ===
+Size: 348160 bytes; 85 pages
+SHA-256: 906cd1f0d7ee009a8a6f8e2ef1e7ae3a460af80144611bbfb657480e5946dce6
+Catalog timestamp candidates (Access/OLE dates; timezone unknown):
+MSysDb at 0x11ed4: 2026-09-14 01:37:01.239000 / 2026-11-24 11:21:21.082000
+MSysNameMap at 0x11252: 2026-11-13 11:08:22.486000 / 2026-11-13 11:08:22.486000
+MSysResources at 0x113cf: 2026-11-13 11:06:28.247000 / 2026-11-13 11:06:28.267000
+MSysNavPaneObjectIDs at 0x11428: 2026-09-14 01:39:19.707000 / 2026-09-14 01:39:19.708000
+MSysAccessStorage at 0x115d4: 2026-09-14 01:37:01.250000 / 2026-09-14 01:37:01.250000
+MSysNavPaneGroups at 0x112a7: 2026-09-14 01:37:01.816000 / 2026-09-14 01:37:01.816000
+MSysNavPaneGroups at 0x11500: 2026-09-14 01:37:01.810000 / 2026-11-13 11:07:00.692000
+MSysNavPaneGroupCategories at 0x1133a: 2026-09-14 01:37:01.816000 / 2026-09-14 01:37:01.816000
+MSysNavPaneGroupCategories at 0x11561: 2026-09-14 01:37:01.810000 / 2026-11-13 11:07:00.692001
+MSysNavPaneGroupToObjects at 0x1148f: 2026-09-14 01:37:01.810000 / 2026-11-13 11:07:00.692000
+f_2F55668B350D45E69CCA1BD7F8D59182_Data at 0x11635: 2026-11-13 11:06:28.250000 / 2026-11-13 11:06:28.250001
+
+Page 17 — UTF-16LE readable strings (byte offsets):
+  0x011252  MSysNameMap
+  0x0112A7  MSysNavPaneGroupsMSysNavPaneGroupToObjects
+  0x0112FD  vvvvvvvvvvt 
+  0x01133A  MSysNavPaneGroupCategoriesMSysNavPaneGroups
+  0x011392  xxxxxxxxxxv 
+  0x0113CF  MSysResources
+  0x011428  MSysNavPaneObjectIDs
+  0x011452  JJJJJJJJJJH 
+  0x01148F  MSysNavPaneGroupToObjects
+  0x0114C3  TTTTTTTTTTR 
+  0x011500  MSysNavPaneGroups
+  0x011524  DDDDDDDDDDB 
+  0x011561  MSysNavPaneGroupCategories
+  0x011597  VVVVVVVVVVT 
+  0x0115D4  MSysAccessStorage
+  0x0115F8  DDDDDDDDDDB 
+  0x011635  f_2F55668B350D45E69CCA1BD7F8D59182_Data
+  0x011685  ppppppppppn 
+  0x0116C2  UserDefined
+  0x011717  SummaryInfo
+  0x01173B  DDD88888886 
+  0x011778  SysRel
+  0x0117C3  Scripts
+  0x011810  Reports
+  0x01185D  Modules
+  0x0118AA  Forms
+  0x0118F3  DataAccessPages
+  0x011950  MSysComplexType_AttachmentTTTTTTTTTTT 
+  0x0119C1  MSysComplexType_TextHHHHHHHHHHH 
+  0x011A26  MSysComplexType_DecimalNNNNNNNNNNN 
+  0x011A91  MSysComplexType_GUIDHHHHHHHHHHH 
+  0x011AF6  MSysComplexType_IEEEDoubleTTTTTTTTTTT 
+  0x011B67  MSysComplexType_IEEESingleTTTTTTTTTTT 
+  0x011BD8  MSysComplexType_LongHHHHHHHHHHH 
+  0x011C3D  MSysComplexType_ShortJJJJJJJJJJJ 
+  0x011CA4  MSysComplexType_UnsignedByteXXXXXXXXXXX 
+  0x011D19  MSysComplexColumnsDDDDDDDDDDD 
+  0x011D7A  MSysRelationships
+  0x011D9E  DDDDDDDDDDB 
+  0x011DDB  MSysQueries
+  0x011E30  MSysACEs
+  0x011E7F  MSysObjects
+  0x011ED4  MSysDb
+  0x011F2B  Relationships
+  0x011F84  Databases
+  0x011FD5  Tables
+
+Page 39 — UTF-16LE readable strings (byte offsets):
+  0x0270D7  FileData
+  0x0270E9  FileFlags
+  0x0270FD  FileName
+  0x02710F  FileTimeStamp
+  0x02712B  FileType
+  0x02713D  FileURL
+
+Page 41 — UTF-16LE readable strings (byte offsets):
+  0x02912D  _Data
+  0x029139  FileData
+  0x02914B  FileFlags
+  0x02915F  FileName
+  0x029171  FileTimeStamp
+  0x02918D  FileType
+  0x02919F  FileURL$MSysResources_Data
+  0x0292C5  _Data$IdxFKPrimaryScalar$MSysComplexPKIndex
+
+Page 68 — UTF-16LE readable strings (byte offsets):
+  0x044AED  MSysResources
+  0x044B1C  MSysNavPaneObjectIDs
+  0x044B59  MSysNavPaneGroupToObjects
+  0x044BA0  MSysNavPaneGroups
+  0x044BD7  MSysNavPaneGroupCategories
+  0x044C20  MSysAccessStorage
+  0x044C57  f_2F55668B350D45E69CCA1BD7F8D59182_Data
+  0x044CBA  MSysComplexType_Attachment
+  0x044D03  MSysComplexType_Text
+  0x044D40  MSysComplexType_Decimal
+  0x044D83  MSysComplexType_GUID
+  0x044DC0  MSysComplexType_IEEEDouble
+  0x044E09  MSysComplexType_IEEESingle
+  0x044E52  MSysComplexType_Long
+  0x044E8F  MSysComplexType_Short
+  0x044ECE  MSysComplexType_UnsignedByte
+  0x044F1B  MSysComplexColumns
+  0x044F54  MSysRelationships
+  0x044F8B  MSysQueries
+  0x044FB6  MSysACEs
+  0x044FDB  MSysObjects
+
+Page 75 — UTF-16LE readable strings (byte offsets):
+  0x04B61E  ANSI Query Mode(Themed Form ControlsTUse Microsoft Access 2007 compatible cache(Clear Cache on Close
+  0x04B6E8  Never Cache
+  0x04B700  AccessVersion NavPane Category>Show Navigation Pane Search Bar
+  0x04B77E  UseMDIMode ShowDocumentTabs>Picture Property Storage Format
+  0x04B7F6  WebDesignMode.CheckTruncatedNumFieldsDOption to enable Monaco SQL Editor$Default Zoom Level
+  0x04B8AE  ProjVer
+  0x04B8BE  HasOfflineLists
+  0x04B8DE  NavPane Closed
+  0x04B8FC  NavPane Width*NavPane Category Name
+  0x04B944  NavPane View By
+  0x04B964  NavPane Sort By&Theme Resource Name
+  0x04BAB5  Custom
+  0x04BAC9  Facet
+  0x04BADF  ANSI Query Mode(Themed Form ControlsTUse Microsoft Access 2007 compatible cache(Clear Cache on Close
+  0x04BBA9  Never Cache
+  0x04BBC1  AccessVersion NavPane Category>Show Navigation Pane Search Bar
+  0x04BC3F  UseMDIMode ShowDocumentTabs>Picture Property Storage Format
+  0x04BCB7  WebDesignMode.CheckTruncatedNumFieldsDOption to enable Monaco SQL Editor$Default Zoom Level
+  0x04BD6F  ProjVer
+  0x04BD7F  HasOfflineLists
+  0x04BD9F  NavPane Closed
+  0x04BDBD  NavPane Width*NavPane Category Name
+  0x04BE05  NavPane View By
+  0x04BE25  NavPane Sort By&Theme Resource Name
+  0x04BF76  Custom
+  0x04BF8A  Facet
+  0x04BFA0  Title
+  0x04BFAC  Author
+  0x04BFBA  Company8
+  0x04BFDC  Database1
+  0x04BFF6  admin
+
+Page 79 — UTF-16LE readable strings (byte offsets):
+  0x04FF72  Facet.thmxthmx
+  0x04FFC1  Office Theme.thmxthmx
+  0x04FFEF  LHH@
+
+Page 80 — UTF-16LE readable strings (byte offsets):
+  0x050F96  thmx
+  0x050FA2  Facetthmx$
+  0x050FC7  thmx
+  0x050FD3  Office Themethmx2*
+
+Page 84 — UTF-16LE readable strings (byte offsets):
+  0x054AC2  MSysNameMap
+  0x054AED  MSysResources
+  0x054B1C  MSysNavPaneObjectIDs
+  0x054B59  MSysNavPaneGroupToObjects
+  0x054BA0  MSysNavPaneGroups
+  0x054BD7  MSysNavPaneGroupCategories
+  0x054C20  MSysAccessStorage
+  0x054C57  f_2F55668B350D45E69CCA1BD7F8D59182_Data
+  0x054CBA  MSysComplexType_Attachment
+  0x054D03  MSysComplexType_Text
+  0x054D40  MSysComplexType_Decimal
+  0x054D83  MSysComplexType_GUID
+  0x054DC0  MSysComplexType_IEEEDouble
+  0x054E09  MSysComplexType_IEEESingle
+  0x054E52  MSysComplexType_Long
+  0x054E8F  MSysComplexType_Short
+  0x054ECE  MSysComplexType_UnsignedByte
+  0x054F1B  MSysComplexColumns
+  0x054F54  MSysRelationships
+  0x054F8B  MSysQueries
+  0x054FB6  MSysACEs
+  0x054FDB  MSysObjects
+
+=== Database1_be.accdb ===
+Size: 311296 bytes; 76 pages
+SHA-256: 8d7f626be0181b61077f097b9bfe7893c1480c9a75f32a966de1b7fd73774497
+Catalog timestamp candidates (Access/OLE dates; timezone unknown):
+MSysDb at 0x11ed4: 2026-09-14 02:00:59.537000 / 2026-10-19 19:07:49.437000
+MSysNavPaneObjectIDs at 0x11443: 2026-10-19 19:07:49.435000 / 2026-10-19 19:07:49.436000
+MSysAccessStorage at 0x118ef: 2026-10-19 19:07:42.110000 / 2026-10-19 19:07:42.110000
+MSysNavPaneGroups at 0x114aa: 2026-10-19 19:07:42.118000 / 2026-10-19 19:07:42.118000
+MSysNavPaneGroups at 0x11643: 2026-10-19 19:07:42.117000 / 2026-10-19 19:07:42.119000
+MSysNavPaneGroupCategories at 0x1153d: 2026-10-19 19:07:42.118000 / 2026-10-19 19:07:42.118000
+MSysNavPaneGroupCategories at 0x116a4: 2026-10-19 19:07:42.117000 / 2026-10-19 19:07:42.118001
+MSysNavPaneGroupToObjects at 0x115d2: 2026-10-19 19:07:42.118000 / 2026-10-19 19:07:42.119000
+
+Page 17 — UTF-16LE readable strings (byte offsets):
+  0x011443  MSysNavPaneObjectIDs
+  0x01146D  JJJJJJJJJJH 
+  0x0114AA  MSysNavPaneGroupsMSysNavPaneGroupToObjects
+  0x011500  vvvvvvvvvvt 
+  0x01153D  MSysNavPaneGroupCategoriesMSysNavPaneGroups
+  0x011595  xxxxxxxxxxv 
+  0x0115D2  MSysNavPaneGroupToObjects
+  0x011606  TTTTTTTTTTR 
+  0x011643  MSysNavPaneGroups
+  0x011667  DDDDDDDDDDB 
+  0x0116A4  MSysNavPaneGroupCategories
+  0x0116DA  VVVVVVVVVVT 
+  0x011717  DataAccessPages
+  0x011774  SysRel
+  0x0117BF  Modules
+  0x01180C  Scripts
+  0x011859  Reports
+  0x0118A6  Forms
+  0x0118EF  MSysAccessStorage
+  0x011913  DDDDDDDDDDB 
+  0x011950  MSysComplexType_AttachmentTTTTTTTTTTT 
+  0x0119C1  MSysComplexType_TextHHHHHHHHHHH 
+  0x011A26  MSysComplexType_DecimalNNNNNNNNNNN 
+  0x011A91  MSysComplexType_GUIDHHHHHHHHHHH 
+  0x011AF6  MSysComplexType_IEEEDoubleTTTTTTTTTTT 
+  0x011B67  MSysComplexType_IEEESingleTTTTTTTTTTT 
+  0x011BD8  MSysComplexType_LongHHHHHHHHHHH 
+  0x011C3D  MSysComplexType_ShortJJJJJJJJJJJ 
+  0x011CA4  MSysComplexType_UnsignedByteXXXXXXXXXXX 
+  0x011D19  MSysComplexColumnsDDDDDDDDDDD 
+  0x011D7A  MSysRelationships
+  0x011D9E  DDDDDDDDDDB 
+  0x011DDB  MSysQueries
+  0x011E30  MSysACEs
+  0x011E7F  MSysObjects
+  0x011ED4  MSysDb
+  0x011F2B  Relationships
+  0x011F84  Databases
+  0x011FD5  Tables
+
+Page 39 — UTF-16LE readable strings (byte offsets):
+  0x0270D7  FileData
+  0x0270E9  FileFlags
+  0x0270FD  FileName
+  0x02710F  FileTimeStamp
+  0x02712B  FileType
+  0x02713D  FileURL
+
+Page 75 — UTF-16LE readable strings (byte offsets):
+  0x04BB7F  MSysNavPaneObjectIDs
+  0x04BBBC  MSysNavPaneGroupToObjects
+  0x04BC03  MSysNavPaneGroups
+  0x04BC3A  MSysNavPaneGroupCategories
+  0x04BC83  MSysAccessStorage
+  0x04BCBA  MSysComplexType_Attachment
+  0x04BD03  MSysComplexType_Text
+  0x04BD40  MSysComplexType_Decimal
+  0x04BD83  MSysComplexType_GUID
+  0x04BDC0  MSysComplexType_IEEEDouble
+  0x04BE09  MSysComplexType_IEEESingle
+  0x04BE52  MSysComplexType_Long
+  0x04BE8F  MSysComplexType_Short
+  0x04BECE  MSysComplexType_UnsignedByte
+  0x04BF1B  MSysComplexColumns
+  0x04BF54  MSysRelationships
+  0x04BF8B  MSysQueries
+  0x04BFB6  MSysACEs
+  0x04BFDB  MSysObjects
+

@@ -1,0 +1,184 @@
+name: iOS starter workflow
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    name: Build and Test default scheme using any available iPhone simulator
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set Default Scheme
+        run: |
+          scheme_list=$(xcodebuild -list -json | tr -d "\n")
+          default=$(echo $scheme_list | ruby -e "require 'json'; puts JSON.parse(STDIN.gets)['project']['targets'][0]")
+          echo $default | cat >default
+          echo Using default scheme: $default
+      - name: Build
+        env:
+          scheme: ${{ 'default' }}
+          platform: ${{ 'iOS Simulator' }}
+        run: |
+          # xcrun xctrace returns via stderr, not the expected stdout (see https://developer.apple.com/forums/thread/663959)
+          device=`xcrun xctrace list devices 2>&1 | grep -oE 'iPhone.*?[^\(]+' | head -1 | awk '{$1=$1;print}' | sed -e "s/ Simulator$//"`
+          if [ $scheme = default ]; then scheme=$(cat default); fi
+          if [ "`ls -A | grep -i \\.xcworkspace\$`" ]; then filetype_parameter="workspace" && file_to_build="`ls -A | grep -i \\.xcworkspace\$`"; else filetype_parameter="project" && file_to_build="`ls -A | grep -i \\.xcodeproj\$`"; fi
+          file_to_build=`echo $file_to_build | awk '{$1=$1;print}'`
+          xcodebuild build-for-testing -scheme "$scheme" -"$filetype_parameter" "$file_to_build" -destination "platform=$platform,name=$device"
+      - name: Test
+        env:
+          scheme: ${{ 'default' }}
+          platform: ${{ 'iOS Simulator' }}
+        run: |
+          # xcrun xctrace returns via stderr, not the expected stdout (see https://developer.apple.com/forums/thread/663959)
+          device=`xcrun xctrace list devices 2>&1 | grep -oE 'iPhone.*?[^\(]+' | head -1 | awk '{$1=$1;print}' | sed -e "s/ Simulator$//"`
+          if [ $scheme = default ]; then scheme=$(cat default); fi
+          if [ "`ls -A | grep -i \\.xcworkspace\$`" ]; then filetype_parameter="workspace" && file_to_build="`ls -A | grep -i \\.xcworkspace\$`"; else filetype_parameter="project" && file_to_build="`ls -A | grep -i \\.xcodeproj\$`"; fi
+          file_to_build=`echo $file_to_build | awk '{$1=$1;print}'`
+          xcodebuild test-without-building -scheme "$scheme" -"$filetype_parameter" "$file_to_build" -destination "platform=$platform,name=$device"
+- name: Find On-Call from PagerDuty
+  # You may pin to the exact commit or the version.
+  # uses: tippy3/who-is-on-call@a7fb93df675a678b2945d184948deef7601fabcc
+  uses: tippy3/who-is-on-call@v1.0.1
+  with:
+    # PagerDuty API token or API key
+    token: 
+    # Escalation policy ID
+    escalation_policy_id: # optional, default is 
+    # Escalation policy name
+    escalation_policy_name: # optional, default is 
+    # Filter to get on-calls. Set 'Level=1' to get 1st responders or '' to get all responders.
+    filter: # optional, default is Level=1
+    - name: AuraScribe Transcribe
+  # You may pin to the exact commit or the version.
+  # uses: aunysillyme-dev/aurascribe@db3b15d914e673bf0fd80aa7e6891918322cecb0
+  uses: aunysillyme-dev/aurascribe@v0.1.6
+  with:
+    # Local audio/video path, podcast MP3 URL, YouTube/Loom/Vimeo URL, or X Space URL
+    input: 
+    # Gemini API key (BYOK)
+    gemini-api-key: 
+    # Output transcript file path
+    out: # optional, default is transcript.md
+    # Optional comma-separated speaker names for attribution and custom vocabulary
+    speakers: # optional, default is 
+    # Transcription mode: verbatim or smart
+    mode: # optional, default is verbatim
+    # Output format: md, txt, json, or srt
+    format: # optional, default is md
+    # Optional SQLite hybrid search index path (e.g. transcripts.db)
+    index: # optional, default is 
+    # Set to true (or an MP3 path) to save a 128 kbps MP3 audio copy
+    save-audio: # optional, default is 
+    # Optional path to a custom vocabulary file (up to 1,000 terms)
+    vocab: # optional, default - name: mobile-thennow
+  # You may pin to the exact commit or the version.
+  # uses: msr2604/mobile-thennow@6a34a545a06208d97d1e380d781341abfa6972ff
+  uses: msr2604/mobile-thennow@v1.1.1
+  with:
+    # Android: the base app, already built by an earlier step (with head-apk). Then thennow builds nothing, so no JDK or build setup is needed. Leave empty to let thennow build both.
+    base-apk: # optional, default is 
+    # Android: the pull request's app, already built by an earlier step (with base-apk).
+    head-apk: # optional, default is 
+    # When thennow builds, a command that prepares a fresh copy of the project. The copy holds only what is in git: files an earlier step wrote must be put there by this command.
+    setup: # optional, default is 
+    # When thennow builds, more arguments for the build tool, one per line.
+    build-args: # optional, default is 
+    # Android, when thennow builds: the JDK to build with, one the machine has (8, 11, 17, 21 or 25). Empty: the job's own JAVA_HOME, for example from an earlier actions/setup-java.
+    java-version: # optional, default is 17
+    # Where the app sits in the repository, if not at the top.
+    subdir: # optional, default is 
+    # iOS: the Xcode scheme to build. Empty: guessed from the project.
+    scheme: # optional, default is 
+    # A Claude Code token (run `claude setup-token` once, store it as a secret). Claude reads the change and plans what to record. Without it only the app's first screen, and screens with saved directions, are reached.
+    claude-token: # optional, default is 
+    # Also replay this many screens the change should not touch, as an alarm. 0 turns it off.
+    controls: # optional, default is 2
+    # Fail the job when a screen the change should not touch changed.
+    fail-on-alarm: # optional, default is true
+    # Post the comment on the pull request. With false, the report is only kept as an artifact.
+    post: # optional, default is true
+    # Token to read the pull request, push the videos and comment. Needs contents and pull-requests write.
+    github-token: # optional, default is ${{ - name: Shopify Theme Deploy & Sync
+  # You may pin to the exact commit or the version.
+  # uses: ShopLab-Team/shopify-theme-deployment-manager@69a058f5c702af3a9e7cce6c1457c07f90f33646
+  uses: ShopLab-Team/shopify-theme-deployment-manager@v1
+  with:
+    # Deployment mode: staging, production, or sync-live
+    mode: 
+    # Shopify store domain (e.g., your-store.myshopify.com or prefix). Can also be set as SHOPIFY_STORE_URL secret.
+    store: # optional
+    # Path to theme directory (e.g., "dist" if theme is in dist folder)
+    theme_path: # optional, default is .
+    # Branch name for staging deployments
+    branch_staging: # optional, default is staging
+    # Branch names for production deployments (comma-separated)
+    branch_production: # optional, default is main,master
+    # Enable build step
+    build_enabled: # optional, default is true
+    # Node version to use
+    build_node_version: # optional, default is 22.x
+    # Package manager: npm, yarn, or pnpm
+    build_package_manager: # optional, default is npm
+    # Build command to run
+    build_command: # optional, default is npm ci && npm run build
+    # Working directory for build
+    build_cwd: # optional, default is .
+    # Glob patterns for JSON files to pull from live theme (newline-separated)
+    json_pull_globs: # optional, default is templates/*.json
+locales/*.json
+config/settings_data.json
+sections/*.json
+snippets/*.json
+templates/customers/*.json
+
+    # Whether to sync JSON files from live theme during staging deployments
+    json_sync_on_staging: # optional, default is true
+    # Additional glob patterns to ignore during push (newline-separated)
+    push_extra_ignore: # optional, default is 
+    # Prevent deletion of files on remote
+    push_nodelete: # optional, default is false
+    # Enable theme backups for production
+    backup_enabled: # optional, default is true
+    # Number of backups to retain
+    backup_retention: # optional, default is 3
+    # Prefix for backup theme names
+    backup_prefix: # optional, default is BACKUP_
+    # Timezone for backup timestamps
+    backup_timezone: # optional, default is UTC
+    # Ignore JSON files on production deploy (except default locale in Phase B)
+    deploy_ignore_json_on_prod: # optional, default is true
+    # Push default locale (en.default.json/schema.json) in Phase B when ignoring JSON
+    deploy_push_default_locale: # optional, default is true
+    # Allow pushing directly to live theme
+    deploy_allow_live_push: # optional, default is false
+    # Enable automatic version incrementing
+    versioning_enabled: # optional, default is true
+    # Version format: "X.X.X" (no padding), "X.X.XX" (patch padding), or "X.XX.XX" (full padding, default)
+    versioning_format: # optional, default is X.XX.XX
+    # Version source: "theme" (use theme name, default) or "release" (use latest GitHub release tag)
+    versioning_source: # optional, default is theme
+    # Optional starting version (e.g., "3.0.0"). Only used with versioning_source: theme if theme has no version
+    versioning_start: # optional
+    # Files to sync: all (sync all theme files), json (only JSON files), custom (use sync_only_globs patterns)
+    sync_files: # optional, default is all
+    # Glob patterns for custom sync mode (newline-separated). Only used when sync_files is "custom". Supports negative patterns with ! prefix
+    sync_only_globs: # optional, default is 
+    # Files to exclude when sync_files is "all" (newline-separated). Example: assets/compiled.css
+    sync_exclude_pattern: # optional, default is 
+    # Branch name for sync commits
+    sync_branch: # optional, default is remote_changes
+    # Target branch for PR in sync-live mode
+    sync_target_branch: # optional, default is staging
+    # Commit message for sync
+    sync_commit_message: # optional, default is chore(sync): import live JSON changes
+    # Sync type: pr (create pull request) or push (direct push to branch)
+    sync_type: # optional, default is pr
+    # Run in dry-run mode (no actual changes)
+    dry_run: # optional, default is false
